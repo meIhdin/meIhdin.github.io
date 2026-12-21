@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nidz’s Diary | Nidhi Sharma</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500;1,700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Vintage parchment glow, subtle botanical corners & drifting petals -->
+  <div class="vintage-vignette" aria-hidden="true"></div>
+  <div class="vintage-corner vc-tl" aria-hidden="true">❦</div>
+  <div class="vintage-corner vc-tr" aria-hidden="true">❦</div>
+  <div class="vintage-corner vc-bl" aria-hidden="true">❦</div>
+  <div class="vintage-corner vc-br" aria-hidden="true">❦</div>
+  <div class="ambient" id="ambient" aria-hidden="true"></div>
+
+  <main class="scene">
+    <div class="book-stage" id="bookStage">
+      <div class="book-tilt" id="bookTilt">
+        <div class="book" id="book">
+
+          <div class="table-shadow"></div>
+          <div class="ribbon" aria-hidden="true"></div>
+
+          <div class="back-cover"></div>
+          <div class="edge-right"></div>
+          <div class="edge-bottom"></div>
+
+          <!-- 7 Pastel Vintage Bookmark Tabs -->
+          <nav class="bookmarks" aria-label="Diary Sections">
+            <button class="bookmark bm-coral" data-section="about">About</button>
+            <button class="bookmark bm-lilac" data-section="skills">Skills</button>
+            <button class="bookmark bm-lavender" data-section="experience">Experience</button>
+            <button class="bookmark bm-peach" data-section="projects">Projects</button>
+            <button class="bookmark bm-sage" data-section="achievements">Wins</button>
+            <button class="bookmark bm-butter" data-section="resume">Resume</button>
+            <button class="bookmark bm-sky" data-section="connect">Connect</button>
+          </nav>
+
+          <!-- LEFT SPREAD PAGE (desktop open view) -->
+          <aside class="page page-left" aria-hidden="true">
+            <div class="left-inner">
+              <p class="chapter-kicker">✦ Nidz’s Diary ✦</p>
+              <h2 class="left-chapter" id="leftChapterTitle">About Me</h2>
+              <div class="left-divider">❦ ✿ ❦</div>
+              <p class="left-quote" id="leftQuote">“Shipping production AI that passes real evals, not just vibe checks.”</p>
+              <div class="pressed-flower">✿</div>
+              <p class="left-meta">Nidhi Sharma · Applied AI Engineer</p>
+              <p class="left-page-num" id="leftPageNum">Chapter I</p>
+            </div>
+            <div class="gutter-left"></div>
+          </aside>
+
+          <!-- RIGHT ACTIVE PAGE -->
+          <section class="page page-right" id="pageRight" aria-live="polite">
+            <div class="gutter-right"></div>
+
+            <div class="paper-top">
+              <button class="close-btn" id="closeBtn" type="button">← Close Diary</button>
+              <span class="section-pill" id="sectionPill">About Me</span>
+            </div>
+
+            <p class="mobile-chapter-quote" id="mobileQuote"></p>
+            <div class="page-content" id="pageContent"></div>
+
+            <div class="page-footer">
+              <button class="flip-btn" id="prevBtn" type="button">← Prev</button>
+              <span class="page-indicator" id="pageIndicator">Page 1 / 1</span>
+              <button class="flip-btn next-cue" id="nextBtn" type="button">Flip Next →</button>
+            </div>
+
+            <div class="page-curl" id="pageCurl" title="Flip to next page"></div>
+          </section>
+
+          <div class="flip-layer" id="flipLayer" aria-hidden="true"></div>
+          <div class="sparkle-layer" id="sparkleLayer" aria-hidden="true"></div>
+
+          <!-- AUTHENTIC VINTAGE HARDCOVER -->
+          <div class="front-cover" id="frontCover" role="button" tabindex="0" aria-label="Open Nidz's Diary">
+            <div class="cover-face cover-front">
+              <div class="cover-sheen" id="coverSheen"></div>
+              <div class="cover-spine"></div>
+              <div class="cover-clasp" aria-hidden="true"><span>✦</span></div>
+              <div class="corner tl"></div>
+              <div class="corner tr"></div>
+              <div class="corner bl"></div>
+              <div class="corner br"></div>
+
+              <div class="cover-frame">
+                <p class="cover-ornament">❦</p>
+                <h1 class="cover-title">Nidz’s<br />Diary</h1>
+                <div class="cover-rule"></div>
+                <p class="cover-sub">Applied AI Engineer</p>
+                <button class="open-btn" id="openBtn" type="button">Open →</button>
+              </div>
+              <p class="cover-hint">tap cover or any bookmark to flip inside</p>
+            </div>
+
+            <div class="cover-face cover-inside">
+              <div class="ex-libris">
+                <p class="ex-kicker">Ex Libris</p>
+                <p class="ex-name">Nidhi Sharma</p>
+                <p class="ex-sub">Bengaluru, India</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
