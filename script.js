@@ -185,15 +185,13 @@ const diaryData = {
     pages: [
       {
         title: "Resume PDF",
-        meta: "Direct phone contact included inside the PDF",
+        meta: "Opens in a new tab · Direct phone contact included inside",
         html: `
-          <p class="page-text">View in-browser or download a copy below:</p>
+          <p class="page-text">Open my 1-page resume in a new tab to view or download:</p>
           <p class="page-text"><strong>Applied AI Engineer</strong></p>
-          <a class="link-btn" href="Applied_AI_Engineer_Nidhi_Sharma.pdf" target="_blank" rel="noopener">View PDF ↗</a>
-          <a class="link-btn" href="Applied_AI_Engineer_Nidhi_Sharma.pdf" download>Download</a>
+          <a class="link-btn" href="Applied_AI_Engineer_Nidhi_Sharma.pdf" target="_blank" rel="noopener">Open Resume PDF ↗</a>
           <p class="page-text" style="margin-top:14px;"><strong>AI Evaluation &amp; Forward-Deployed AI</strong></p>
-          <a class="link-btn" href="AI_Eval_and_FDE_Nidhi_Sharma.pdf" target="_blank" rel="noopener">View PDF ↗</a>
-          <a class="link-btn" href="AI_Eval_and_FDE_Nidhi_Sharma.pdf" download>Download</a>
+          <a class="link-btn" href="AI_Eval_and_FDE_Nidhi_Sharma.pdf" target="_blank" rel="noopener">Open Resume PDF ↗</a>
         `
       }
     ]
